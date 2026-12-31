@@ -4,16 +4,16 @@ window.SITE_I18N = {
     _weeks: (w) => `~${w} week${w > 1 ? "s" : ""}`,
     _months: (m) => `~${m} months`,
     _wa: (biz, pkg) => [
-      "Hi Bali Web Studio,",
+      "Hi Karang Digital,",
       biz ? `I'm reaching out about a website for ${biz}.` : "I'm interested in a website for my Bali business.",
       `Package: ${pkg}`,
       "Could you share next steps and turnaround time?"
     ],
-    navWork: "Live Work", navRoi: "OTA Math", navPkg: "Packages", navContact: "Start a Site", navCta: "WhatsApp Us",
-    heroKicker: "BALI HOSPITALITY & LOCAL BRANDS · 5–7 DAY LAUNCH",
-    heroTitle: "Direct-booking websites built for Bali businesses.",
-    heroLead: "Every website is designed from scratch around your property, photos, and WhatsApp flow — never recycled templates. Keep the 15–18% OTA commission you already earned.",
-    heroBtn1: "See 9 Live Demos", heroBtn2: "Packages (Rp 3.5M–6M)",
+    navWork: "Live Work", navRoi: "OTA Math", navFounder: "Studio", navPkg: "Packages", navContact: "Start a Site", navCta: "WhatsApp Us",
+    heroKicker: "BALI DIGITAL CRAFT · 48–72H LAUNCH",
+    heroTitle: "Websites carved for Bali hospitality — built to keep 100% of your bookings.",
+    heroLead: "Every site is built from scratch around your real photos, your area, and your WhatsApp flow — never recycled templates. Stop giving 15–20% of every stay to Airbnb and Booking.com.",
+    heroBtn1: "Explore 9 Live Builds", heroBtn2: "Calculate OTA Savings",
     pr1: "Villas, surf, boats, cafés & studios", pr2: "Direct WhatsApp inquiry & booking", pr3: "Zero monthly hosting · 10 languages", pr4: "Free 15-min Google Maps tune-up included",
     wkKicker: "NINE FEATURED LIVE BUILDS (16 TOTAL)", wkTitle: "Zero templates. Nine distinct Bali brands.",
     wkNote: "Every project below is live, responsive on 390px mobile, multi-language ready (10 languages), and wired directly to WhatsApp and Google Maps.",
@@ -52,7 +52,7 @@ window.SITE_I18N = {
     _weeks: (w) => `~${w} minggu`,
     _months: (m) => `~${m} bulan`,
     _wa: (biz, pkg) => [
-      "Halo Bali Web Studio,",
+      "Halo Karang Digital,",
       biz ? `Saya dari ${biz}.` : "Saya tertarik membuat website untuk bisnis saya di Bali.",
       `Paket yang diminati: ${pkg}`,
       "Boleh info proses dan estimasi jadwal pengerjaannya?"
@@ -100,7 +100,7 @@ window.SITE_I18N = {
     _weeks: (w) => `~${w} нед.`,
     _months: (m) => `~${m} мес.`,
     _wa: (biz, pkg) => [
-      "Здравствуйте, Bali Web Studio!",
+      "Здравствуйте, Karang Digital!",
       biz ? `Интересует сайт для ${biz}.` : "Интересует сайт для моего бизнеса на Бали.",
       `Пакет: ${pkg}`,
       "Расскажите, пожалуйста, о сроках и следующих шагах."
@@ -148,7 +148,7 @@ window.SITE_I18N = {
     _weeks: (w) => `~${w} أسابيع`,
     _months: (m) => `~${m} أشهر`,
     _wa: (biz, pkg) => [
-      "مرحباً Bali Web Studio،",
+      "مرحباً Karang Digital،",
       biz ? `أتواصل بخصوص موقع إلكتروني لـ ${biz}.` : "أرغب في إنشاء موقع إلكتروني لمشروعي في بالي.",
       `الباقة المختارة: ${pkg}`,
       "هل يمكنكم مشاركة الخطوات التالية ومدة التنفيذ؟"
@@ -196,7 +196,7 @@ window.SITE_I18N = {
     _weeks: (w) => `约 ${w} 周`,
     _months: (m) => `约 ${m} 个月`,
     _wa: (biz, pkg) => [
-      "您好 Bali Web Studio，",
+      "您好 Karang Digital，",
       biz ? `我想为 ${biz} 咨询定制网站。` : "我想为我在巴厘岛的业务定制一个网站。",
       `意向方案：${pkg}`,
       "方便分享一下流程和预计上线时间吗？"
@@ -244,7 +244,7 @@ window.SITE_I18N = {
     _weeks: (w) => `~${w} sem.`,
     _months: (m) => `~${m} mois`,
     _wa: (biz, pkg) => [
-      "Bonjour Bali Web Studio,",
+      "Bonjour Karang Digital,",
       biz ? `Je vous contacte pour un site web pour ${biz}.` : "Je souhaite créer un site web pour mon activité à Bali.",
       `Formule : ${pkg}`,
       "Pouvez-vous m'indiquer les prochaines étapes et les délais ?"
@@ -292,7 +292,7 @@ window.SITE_I18N = {
     _weeks: (w) => `~${w} Wochen`,
     _months: (m) => `~${m} Monate`,
     _wa: (biz, pkg) => [
-      "Hallo Bali Web Studio,",
+      "Hallo Karang Digital,",
       biz ? `ich interessiere mich für eine Website für ${biz}.` : "ich interessiere mich für eine Website für mein Business auf Bali.",
       `Paket: ${pkg}`,
       "Können Sie die nächsten Schritte und die Dauer nennen?"
@@ -340,7 +340,7 @@ window.SITE_I18N = {
     _weeks: (w) => `~${w} weken`,
     _months: (m) => `~${m} maanden`,
     _wa: (biz, pkg) => [
-      "Hoi Bali Web Studio,",
+      "Hoi Karang Digital,",
       biz ? `Ik neem contact op voor een website voor ${biz}.` : "Ik heb interesse in een website voor mijn bedrijf op Bali.",
       `Pakket: ${pkg}`,
       "Kun je de volgende stappen en doorlooptijd delen?"
@@ -388,7 +388,7 @@ window.SITE_I18N = {
     _weeks: (w) => `약 ${w}주`,
     _months: (m) => `약 ${m}개월`,
     _wa: (biz, pkg) => [
-      "안녕하세요 Bali Web Studio,",
+      "안녕하세요 Karang Digital,",
       biz ? `${biz} 웹사이트 제작을 문의드립니다.` : "발리 비즈니스 웹사이트 제작에 관심이 있습니다.",
       `관심 패키지: ${pkg}`,
       "진행 절차와 예상 기간을 안내해 주실 수 있을까요?"
@@ -436,7 +436,7 @@ window.SITE_I18N = {
     _weeks: (w) => `約${w}週間`,
     _months: (m) => `約${m}か月`,
     _wa: (biz, pkg) => [
-      "Bali Web Studio様、こんにちは。",
+      "Karang Digital様、こんにちは。",
       biz ? `${biz}のウェブサイト制作について相談したいです。` : "バリ島のビジネス向けウェブサイト制作に興味があります。",
       `希望プラン：${pkg}`,
       "進め方と制作期間の目安を教えていただけますか？"
