@@ -11,7 +11,7 @@
   <meta property="og:url" content="https://madbooi.github.io/bali-web-studio/">
   <meta property="og:image" content="https://madbooi.github.io/bali-web-studio/assets/work-mawali.jpg">
   <meta property="og:locale" content="en_US">
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23070808'/%3E%3Cpath d='M18 14h8v36h-8zM28 32L44 14h10L37 32l17 18H44z' fill='%23D8AE6E'/%3E%3C/svg%3E">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23F4EFE6'/%3E%3Cpath d='M16 14h8v36h-8z' fill='%2311386B'/%3E%3Cpath d='M26 32L42 14h10L35 32l17 18H42z' fill='%23C9522B'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@600;700&display=swap" rel="stylesheet">
@@ -26,8 +26,8 @@
       <a href="#top" class="brand" aria-label="Karang Digital Home">
         <span class="brand-mark" aria-hidden="true">
           <svg width="20" height="20" viewBox="0 0 32 32" fill="none">
-            <path d="M5 4h5v24H5V4Z" fill="#F4EFE6"/>
-            <path d="M12 16 23 4h6L17.5 16 29 28h-6L12 16Z" fill="#D8AE6E"/>
+            <path d="M5 4h5v24H5V4Z" fill="#11386B"/>
+            <path d="M12 16 23 4h6L17.5 16 29 28h-6L12 16Z" fill="#C9522B"/>
           </svg>
         </span>
         <span class="brand-text">
@@ -62,7 +62,7 @@
             <option value="ja">JA · 日本語</option>
           </select>
         </div>
-        <a href="https://wa.me/6281259754022?text=Hi%20Sammy%20at%20Karang%20Digital%2C%20I%27d%20like%20to%20ask%20about%20a%20website%20for%20my%20Bali%20business." target="_blank" rel="noopener" class="btn btn-brass btn-sm wa-link" data-i18n="navCta">WhatsApp Us</a>
+        <a href="https://wa.me/6281259754022?text=Hi%20Sammy%20at%20Karang%20Digital%2C%20I%27d%20like%20to%20ask%20about%20a%20website%20for%20my%20Bali%20business." target="_blank" rel="noopener" class="btn btn-cobalt btn-sm wa-link" data-i18n="navCta">WhatsApp Us</a>
         <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mobileNav" aria-label="Toggle menu">
           <span></span><span></span>
         </button>
@@ -76,61 +76,89 @@
         <a href="#founder" data-i18n="navFounder">Studio</a>
         <a href="#packages" data-i18n="navPkg">Packages</a>
         <a href="#contact" data-i18n="navContact">Start a Site</a>
-        <a href="#contact" class="btn btn-brass" data-i18n="navCta">WhatsApp Us</a>
+        <a href="#contact" class="btn btn-cobalt" data-i18n="navCta">WhatsApp Us</a>
       </div>
     </nav>
   </header>
 
   <main id="top">
-    <!-- SECTION 1: 3D VOLCANIC HERO -->
-    <section class="hero">
-      <div class="hero-grid-bg" aria-hidden="true"></div>
-      <canvas id="heroCanvas" aria-hidden="true"></canvas>
+    <!-- SECTION 1: 3D KARANG SCROLL-TO-OPEN HERO STAGE -->
+    <section class="karang-stage" id="karangStage" aria-label="Karang Digital 3D Opening">
+      <div class="karang-sticky">
+        <div class="hero-grid-bg" aria-hidden="true"></div>
+        <canvas id="karangCanvas" aria-hidden="true"></canvas>
 
-      <div class="wrap">
-        <div class="hero-grid">
-          <div class="hero-reveal">
-            <div class="hero-meta">
-              <span class="hero-dot" aria-hidden="true"></span>
-              <span data-i18n="heroKicker">BALI DIGITAL CRAFT · 48–72H LAUNCH</span>
-            </div>
-            <h1 data-i18n="heroTitle">Websites carved for Bali hospitality — built to keep 100% of your bookings.</h1>
-            <p class="hero-lead" data-i18n="heroLead">
-              Every site is built from scratch around your real photos, your area, and your WhatsApp flow — never recycled templates. Stop giving 15–20% of every stay to Airbnb and Booking.com.
-            </p>
-            <div class="hero-actions">
-              <a href="#work" class="btn btn-brass" data-i18n="heroBtn1">Explore 9 Live Builds</a>
-              <a href="#roi" class="btn btn-outline" data-i18n="heroBtn2">Calculate OTA Savings</a>
-            </div>
+        <!-- Layer A: First-Glance Closed Karang Title (fades as reef parts open) -->
+        <div class="karang-intro" id="karangIntro">
+          <div class="karang-intro-top mono">
+            <span class="hero-dot" aria-hidden="true"></span>
+            <span>KARANG · REEF LIMESTONE &amp; DIGITAL CRAFT · BALI</span>
           </div>
 
-          <div class="hero-stage hero-reveal">
-            <a href="https://madbooi.github.io/villa-mawali/" target="_blank" rel="noopener" class="hero-frame tilt-3d" aria-label="Open Villa Mawali live build">
-              <div class="hero-frame-bar">
-                <div style="display:flex; align-items:center;">
-                  <span class="win-dots" aria-hidden="true"><i></i><i></i><i></i></span>
-                  <span>FEATURED · KUTA, BALI</span>
-                </div>
-                <span style="color:var(--brass-hi);">LIVE ↗</span>
-              </div>
-              <div class="hero-frame-media">
-                <img src="assets/work-mawali.jpg" alt="Villa Mawali Kuta private pool estate" class="hero-frame-img" width="640" height="480" fetchpriority="high">
-                <span class="crop-mark crop-tl" aria-hidden="true"></span>
-                <span class="crop-mark crop-tr" aria-hidden="true"></span>
-                <span class="crop-mark crop-bl" aria-hidden="true"></span>
-                <span class="crop-mark crop-br" aria-hidden="true"></span>
-              </div>
-              <div class="hero-frame-cap">
-                <div>
-                  <strong>Villa Mawali Kuta</strong>
-                  <span>5BR Pool Estate · Direct vs. OTA Estimator</span>
-                </div>
-                <span class="mono" style="color:var(--reef); font-weight:600;">0% OTA</span>
-              </div>
-            </a>
+          <div class="karang-intro-center">
+            <div class="karang-monolith-title">KARANG</div>
+            <div class="karang-monolith-sub mono">Direct-Booking Craft · Bali</div>
+          </div>
+
+          <div class="karang-scroll-cue">
+            <button type="button" class="scroll-pill" id="btnOpenKarang">Scroll to open the Karang ↓</button>
+            <span class="scroll-line" aria-hidden="true"></span>
           </div>
         </div>
 
+        <!-- Layer B: Revealed Hero (emerges cleanly through the parted 3D Karang!) -->
+        <div class="hero-revealed" id="heroRevealed">
+          <div class="wrap">
+            <div class="hero-grid">
+              <div>
+                <div class="hero-meta">
+                  <span class="hero-dot" aria-hidden="true"></span>
+                  <span data-i18n="heroKicker">BALI DIGITAL CRAFT · 48–72H LAUNCH</span>
+                </div>
+                <h1 data-i18n="heroTitle">Websites carved for Bali hospitality — built to keep 100% of your bookings.</h1>
+                <p class="hero-lead" data-i18n="heroLead">
+                  Every site is built from scratch around your real photos, your area, and your WhatsApp flow — never recycled templates. Stop giving 15–20% of every stay to Airbnb and Booking.com.
+                </p>
+                <div class="hero-actions">
+                  <a href="#work" class="btn btn-cobalt" data-i18n="heroBtn1">Explore 9 Live Builds</a>
+                  <a href="#roi" class="btn btn-outline" data-i18n="heroBtn2">Calculate OTA Savings</a>
+                </div>
+              </div>
+
+              <div class="hero-stage">
+                <a href="https://madbooi.github.io/villa-mawali/" target="_blank" rel="noopener" class="hero-frame tilt-3d" aria-label="Open Villa Mawali live build">
+                  <div class="hero-frame-bar">
+                    <div style="display:flex; align-items:center;">
+                      <span class="win-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                      <span>FEATURED · KUTA, BALI</span>
+                    </div>
+                    <span style="color:var(--cobalt); font-weight:600;">LIVE ↗</span>
+                  </div>
+                  <div class="hero-frame-media">
+                    <img src="assets/work-mawali.jpg" alt="Villa Mawali Kuta private pool estate" class="hero-frame-img" width="640" height="480" fetchpriority="high">
+                    <span class="crop-mark crop-tl" aria-hidden="true"></span>
+                    <span class="crop-mark crop-tr" aria-hidden="true"></span>
+                    <span class="crop-mark crop-bl" aria-hidden="true"></span>
+                    <span class="crop-mark crop-br" aria-hidden="true"></span>
+                  </div>
+                  <div class="hero-frame-cap">
+                    <div>
+                      <strong>Villa Mawali Kuta</strong>
+                      <span>5BR Pool Estate · Direct vs. OTA Estimator</span>
+                    </div>
+                    <span class="mono" style="color:var(--terracotta); font-weight:700;">0% OTA</span>
+                  </div>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROOF STRIP -->
+    <section class="proof-sec" aria-label="Key studio facts">
+      <div class="wrap">
         <div class="proof-bar">
           <div class="proof-item">
             <strong class="num">16 Live Builds</strong>
@@ -160,7 +188,7 @@
       </div>
     </div>
 
-    <!-- SECTION 2: LIVE WORK GALLERY (3D TILT CARDS) -->
+    <!-- SECTION 2: LIVE WORK GALLERY -->
     <section class="sec sec-alt" id="work">
       <div class="wrap">
         <div class="sec-head">
@@ -339,8 +367,8 @@
 
           <div class="split-meter">
             <div class="split-meter-labels mono">
-              <span id="splitKeepLbl" style="color:var(--reef);">You keep 85% via OTA (100% direct)</span>
-              <span id="splitOtaLbl" style="color:var(--ember);">15% lost to OTA</span>
+              <span id="splitKeepLbl" style="color:var(--cobalt);">You keep 85% via OTA (100% direct)</span>
+              <span id="splitOtaLbl" style="color:var(--terracotta);">15% lost to OTA</span>
             </div>
             <div class="split-bar" aria-hidden="true">
               <div class="split-keep" id="splitKeepBar" style="width:85%;"></div>
@@ -487,7 +515,7 @@
                 <li data-i18n="p2L4">Custom .com / .id domain connection included</li>
               </ul>
             </div>
-            <a href="#contact" class="btn btn-brass pkg-pick" data-pkg="Direct Booking Pro (Rp 4.5M)" data-i18n="pickPkg2">Choose Pro</a>
+            <a href="#contact" class="btn btn-cobalt pkg-pick" data-pkg="Direct Booking Pro (Rp 4.5M)" data-i18n="pickPkg2">Choose Pro</a>
           </article>
 
           <article class="pkg-card">
@@ -568,7 +596,7 @@
               <option value="B2B Partner / Multi-Villa (Rp 2.75M/villa)">B2B Partner / Multi-Villa — Rp 2.75M / villa</option>
             </select>
           </div>
-          <button type="submit" class="btn btn-brass" data-i18n="fSend">Start Chat on WhatsApp ↗</button>
+          <button type="submit" class="btn btn-cobalt" data-i18n="fSend">Start Chat on WhatsApp ↗</button>
           <p class="form-note" data-i18n="fNote">Zero obligation · Built hands-on in Bali by Sammy Alimam</p>
         </form>
       </div>
